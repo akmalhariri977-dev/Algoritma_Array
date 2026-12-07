@@ -15,6 +15,8 @@
 
 ---
 
+Array di C++ adalah struktur data untuk menyimpan sekumpulan nilai dengan tipe data yang sama di lokasi memori yang saling bersebelahan.
+
 ## About Me
 
 Saya adalah seorang mahasiswa/pemrogram yang tertarik pada dunia pemrograman, algoritma, dan pemecahan masalah.  
